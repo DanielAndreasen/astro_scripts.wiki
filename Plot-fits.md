@@ -12,6 +12,8 @@ There exists some features if you need it envoked with different keywords.
 * `-r`: RV shift the spectrum (unit: km/s).
 * `-r1`: RV shift the model/Sun (unit: km/s).
 * `-r2`: RV shift the tellurics (unit: km/s).
+* `-c`: Do a CCF for either
+    `0`: nothing
 
 
 has the feature to plot a part of the solar spectrum and telluric lines,

@@ -7,6 +7,10 @@
 
 * [[ Plot fits ]]
 * [[ Numpy 2 moog ]]
+* [[ ASCII 2 FITS ]]
+* [[ Data filtering ]]
+* [[ VALD extract ]]
+* [[ VALD prepare ]]
 
 **Getting involved**
 * [[ Fork me ]]

@@ -1,4 +1,8 @@
-* Requirements
+** Installation **
+[[ Requirements ]]
+[[ Changing the PATH ]]
 
-* [Plot fits](https://github.com/DanielAndreasen/astro_scripts/wiki/Plot-fits)
-* numpy2moog
+** Scripts **
+
+* [[ Plot fits ]]
+* [[ numpy2moog ]]

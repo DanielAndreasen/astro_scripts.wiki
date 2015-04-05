@@ -1,9 +1,9 @@
-** Installation **
+**Installation**
 
 [[ Requirements ]]
 [[ Changing the PATH ]]
 
-** Scripts **
+**Scripts**
 
 * [[ Plot fits ]]
 * [[ numpy2moog ]]

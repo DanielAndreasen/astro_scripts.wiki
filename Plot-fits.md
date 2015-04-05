@@ -5,6 +5,7 @@ plot a fits file and leave you in pan mode (matplotlib).
 There exists some features if you need it envoked with different keywords.
 
 ## Keywords
+* `<filename>`: The FITS file (only non-optional keyword).
 * `-t`: Plot a telluric spectrum (only available from 1µm-2.5µm). This spectrum is from TAPAS.
 * `-s`: Plot the Solar spectrum. This is from [BASS2000](http://bass2000.obspm.fr/home.php).
 * `-m`: Plot a model (need to specify the PATH to the model). If `-m` and `-s` is specified, only the model will be plotted.
@@ -12,18 +13,17 @@ There exists some features if you need it envoked with different keywords.
 * `-r`: RV shift the spectrum (unit: km/s).
 * `-r1`: RV shift the model/Sun (unit: km/s).
 * `-r2`: RV shift the tellurics (unit: km/s).
-* `-c`: Do a CCF for either
-    1. `0`: nothing
+* `-c`: Calculate a CCF, find the RV and correct for either
+    1. `0`: Nothing.
+    2. `s`: The solar spectrum.
+    3. `m`: The model spectrum.
+    4. `t`: The telluric spectrum.
+    5. `2`: If the telluric and solar/model is specified, find CCF for both.
+* `-h`: Print help text
 
-
-has the feature to plot a part of the solar spectrum and telluric lines,
-and finally redshift the spectrum.
-
-For this script one needs to use the telluric and solar spectrum
-provided here and change the path in `plot_fits` in line 46 and line 57.
-
-The wavelength vector is created from the fits (which should be 1D). It uses
-the keywords
+## Prepare the spectra
+The spectra should be 1D containing the flux. The data need to be on a regular wavelength grid (see [[ ASCII 2 FITS ]].
+The wavelength vector is created from the fits. It uses the following keywords from the header:
    - CRVAL1: The beginning of the wavelength.
    - CDELT1: The step in wavelength.
    - NAXIS: The length of the wavelength vector.

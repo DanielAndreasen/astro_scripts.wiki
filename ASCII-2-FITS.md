@@ -1,0 +1,1 @@
+Nice little tool. And there is a link from [[ Plot fits ]].

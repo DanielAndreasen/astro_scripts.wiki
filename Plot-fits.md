@@ -22,10 +22,11 @@ There exists some features if you need it envoked with different keywords.
 * `-h`: Print help text
 
 ## Prepare the spectra
-The spectra should be 1D containing the flux. The data need to be on a regular wavelength grid (see [[ ASCII 2 FITS ]].
+The spectra should be 1D containing the flux. The data need to be on a regular wavelength grid (see [[ ASCII 2 FITS ]]).
 The wavelength vector is created from the fits. It uses the following keywords from the header:
    - CRVAL1: The beginning of the wavelength.
    - CDELT1: The step in wavelength.
    - NAXIS: The length of the wavelength vector.
 
+## Explaining the figure
 <img src="https://github.com/DanielAndreasen/astro_scripts/blob/master/figure1.png" />

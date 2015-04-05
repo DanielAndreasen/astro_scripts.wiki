@@ -28,4 +28,4 @@ The wavelength vector is created from the fits. It uses the following keywords f
    - CDELT1: The step in wavelength.
    - NAXIS: The length of the wavelength vector.
 
-![Example](figure1.png "An example of using plot_fits with matplotlib")
+<img src="https://github.com/DanielAndreasen/astro_scripts/blob/master/figure1.png" />

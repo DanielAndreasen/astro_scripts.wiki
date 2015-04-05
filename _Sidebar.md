@@ -1,7 +1,7 @@
 **Installation**
 
-[[ Requirements ]]
-[[ Changing the PATH ]]
+* [[ Requirements ]]
+* [[ Changing the PATH ]]
 
 **Scripts**
 

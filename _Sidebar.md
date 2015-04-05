@@ -1,4 +1,5 @@
 ** Installation **
+
 [[ Requirements ]]
 [[ Changing the PATH ]]
 

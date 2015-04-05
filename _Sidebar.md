@@ -6,4 +6,4 @@
 **Scripts**
 
 * [[ Plot fits ]]
-* [[ numpy2moog ]]
+* [[ Numpy 2 moog ]]

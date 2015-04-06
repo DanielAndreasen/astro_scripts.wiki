@@ -3,7 +3,7 @@ I recommend adding the folder to your `PATH` vairable. This way you will be able
 Common for all (I think) is that you need to edit the <shell>rc file, e.g. `bashrc` (this is the standard for most cases).
 
     | Shell | Adding to rc file                 |
-    ---------------------------------------------
+    |-------|-----------------------------------|
     | bash  | PATH=$PATH:path/to/astro_scripts  |
     | zsh   | PATH=$PATH:path/to/astro_scripts  |
 

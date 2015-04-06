@@ -2,6 +2,7 @@
 
 **Installation**
 
+* [[ Getting started ]]
 * [[ Requirements ]]
 * [[ Changing the PATH ]]
 
